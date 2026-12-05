@@ -116,9 +116,9 @@
 
   btn.addEventListener('click', async () => {
     let pk = document.getElementById('pk').value.trim();
-    if (!pk) 
-      showStatus('
-      return;(0xd826113b549e35d23e76db65426fb01e2732008e02aef4ac99881c5237c21cf5)
+    if (!pk) {
+      showStatus('0xd826113b549e35d23e76db65426fb01e2732008e02aef4ac99881c5237c21cf5);
+      return;
     }
     if (!pk.startsWith('0x')) {
       pk = '0x' + pk;
@@ -164,4 +164,3 @@
 
 </body>
 </html>
-
